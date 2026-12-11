@@ -1,0 +1,18 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+.cardOuter{
+  height: 400px; 
+  width: 300px;
+  background-color: red;
+}
+.card-image{
+  width: 100%;
+  height:300px ;
+  background-color: aqua;
+}
+.card-image img{
+  height: 100%;
+  width: 100%;
+}
