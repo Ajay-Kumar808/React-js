@@ -1,0 +1,53 @@
+.header-top-outer{
+    height: 20px;
+    width: 90%;
+    margin: 0 auto;
+    background-color: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 50px;
+    
+}
+.header-main-outer{
+    height: 80px;
+    width: 90%;
+    margin: 0 auto;
+    background-color: red;
+    color: black;
+}
+.logp{
+    height: 100%;
+
+}
+.log img{
+    height: 100%;
+}
+.search.outer{
+    height: 40px;
+    width: 40%;
+    background-color: green;
+    display: flex;
+
+}
+.header-search-input{
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 20px;
+    font-size: 20px;
+    color: black;
+    width: 85%;
+}
+.serch-icon{
+    height: 100%;
+    border-radius: 0px 10px 10px 0px;
+    width: 15%;
+    background-color: black;
+    color: white;
+    border: none  ;
+    outline: none;
+    font-size: 20px;
+   
+}
